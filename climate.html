@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width initial-scale=1">
+
+  <title>Site climate (experimental) | SEOSAW</title>
+  <meta name="description" content="A Socio-Ecological Observatory for Studying African Woodlands
+">
+
+  
+  <!-- Preview build (dev branch, see bitbucket-pipelines.yml): keep it out of search results -->
+  <meta name="robots" content="noindex">
+  
+  <link rel="canonical" href="https://seosaw.africa/preview/climate.html">
+
+  <link rel="stylesheet" href="/preview/css/main.css">
+
+  
+
+  <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+
+</head>
+
+  <body>
+    <header class="header">
+	<div class="header-container">
+		<div class="nav">
+			<span class="title">
+				<li>
+					<a href="/preview/index.html">home</a>
+				</li>
+			</span>
+			<span class="title">
+				<li>
+					<a href="/preview/about.html">about</a>
+				</li>
+			</span>
+			<span class="title">
+				<li>
+					<a href="/preview/people.html">people</a>
+				</li>
+			</span>
+			<span class="title">
+				<li>
+					<a href="/preview/publications.html">publications</a>
+				</li>
+			</span>
+			<span class="title">
+				<li>
+					<a href="/preview/data.html">data</a>
+				</li>
+			</span>
+			<span class="title">
+				<li>
+					<a href="/preview/manuals.html">manuals</a>
+				</li>
+			</span>
+			<span class="title">
+				<li>
+					<a href="/preview/news.html">news</a>
+				</li>
+			</span>
+			<span class="title">
+				<li>
+					<a href="/preview/contact.html">contact</a>
+				</li>
+			</span>
+
+
+		</div>
+		<div class="nav-bar-title">
+			<a href="/preview/index.html">SEOSAW</a>
+		</div>
+		<div class="description">A Socio-Ecological Observatory for Studying African Woodlands</div>
+	</div>
+</header>
+
+    <br>
+      <div class="page-content">
+        <h1 id="seasonal-climate-at-seosaw-sites">Seasonal climate at SEOSAW sites</h1>
+
+<p class="climate-note"><strong>Experimental.</strong> This page is being tested and may change. Sites are still being added.</p>
+
+<p>This page tracks rainfall, soil moisture and air temperature at SEOSAW sites month by month. It compares the current growing season with last season, with past El Niño seasons and with the 1991–2020 normal, to show where a season is turning out unusual, and adds a simple forecast for the coming months. El Niño usually brings a drier, hotter wet season to much of southern Africa and wetter conditions to parts of East Africa. NOAA’s <a href="https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml">ENSO page</a> gives the current state and outlook.</p>
+
+<div id="climate-app" class="climate-app">Loading the climate data…</div>
+<script>window.SEOSAW_BASEURL = "/preview";</script>
+
+<script src="/preview/scripts/climate.js" defer=""></script>
+
+<h2 id="about-the-data">About the data</h2>
+
+<ul>
+  <li><strong>Source.</strong> Temperature and soil moisture come from ERA5-Land (0.1° grid, about 11 km) and rainfall from ERA5 (0.25°, about 28 km). Both are reanalyses from the Copernicus Climate Change Service, accessed through the Open-Meteo Historical Weather API. They are model estimates for the grid cell around each site, not measurements on the plots.</li>
+  <li><strong>Site locations</strong> are the points on the <a href="/preview/data.html">plot map</a>: the mean location of each site’s permanent plots, rounded to 0.1°.</li>
+  <li><strong>Normal.</strong> Each month is compared with the same month in 1991–2020, and rainfall since the season started with the 30 seasons that started in 1991–2020. The shaded band is the 10th to 90th percentile: in 8 years out of 10, values fall inside it.</li>
+  <li><strong>Seasons</strong> start in the middle of each site’s driest three months, so that the wet season falls within one season year. The heading above the charts gives each site’s months.</li>
+  <li><strong>Forecast.</strong> The dotted line is the ECMWF seasonal forecast (SEAS5) for the next months: the average of its 51 runs, from the Open-Meteo Seasonal Forecast API. Rainfall is the forecast’s ratio to the model’s own normal, applied to the site’s 1991–2020 normal. Temperature is the forecast change in mean temperature, added to the normal maximum, because the forecast has no maximum temperature. It is updated monthly. Seasonal forecasts are most reliable in strong El Niño or La Niña years, but they can still be wrong, and an average of 51 runs hides how far they disagree. There is no soil moisture forecast.</li>
+  <li><strong>Soil moisture</strong> is the volume of water per volume of soil, averaged over the top metre.</li>
+  <li><strong>El Niño seasons</strong> are those with a strong event (peak Oceanic Niño Index of 1.5 °C or more, from NOAA): 1991–92, 1997–98, 2009–10, 2015–16 and 2023–24.</li>
+  <li><strong>Updates.</strong> The data are updated monthly, about a week after the end of each month. The latest months use preliminary ERA5 data, which can still be revised slightly.</li>
+</ul>
+
+<p class="climate-small">Contains modified Copernicus Climate Change Service information (1991–2026). Neither the European Commission nor ECMWF is responsible for any use that may be made of the information it contains. Forecasts from the ECMWF SEAS5 seasonal forecast system. Weather data by <a href="https://open-meteo.com/">Open-Meteo.com</a>, licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Muñoz-Sabater et al. (2021) ERA5-Land: a state-of-the-art global reanalysis dataset for land applications. <i>Earth System Science Data</i> 13: 4349–4383, <a href="https://doi.org/10.5194/essd-13-4349-2021">doi:10.5194/essd-13-4349-2021</a>. Hersbach et al. (2020) The ERA5 global reanalysis. <i>Quarterly Journal of the Royal Meteorological Society</i> 146: 1999–2049, <a href="https://doi.org/10.1002/qj.3803">doi:10.1002/qj.3803</a>. Zippenfenig (2023) Open-Meteo.com Weather API. Zenodo, <a href="https://doi.org/10.5281/zenodo.7970649">doi:10.5281/zenodo.7970649</a>.</p>
+
+
+    	<footer class="footer">
+	<hr>
+    <div class="footer-img">
+    	<span class="footer-label">SEOSAW is an activity of the</span>
+    	<a href="http://miombonetwork.org/" title="Miombo Network" target="_blank">
+			<img src="/preview/images/inst_logos/miombo_network.png" alt="Miombo Network">
+    	</a>
+    	<span class="footer-label">Hosted by:</span>
+    	<a href="https://blogs.ed.ac.uk/land-system-science/" title="University of Edinburgh LANDteam" target="_blank">
+	    	<img src="/preview/images/inst_logos/uoe.png" alt="University of Edinburgh LANDteam">
+    	</a>
+    	<a href="https://www.wits.ac.za/apes/" title="Wits APES" target="_blank">
+			<img src="/preview/images/inst_logos/wits.png" alt="Wits APES">
+    	</a>
+    	<a href="https://www.nust.na/" title="Namibia University of Science and Technology" target="_blank">
+			<img src="/preview/images/inst_logos/nust.png" alt="NUST">
+    	</a>
+    </div>
+</footer>
+
+      </div>
+  </body>
+</html>
